@@ -146,3 +146,45 @@ section {
   right: 18px;
   bottom: 18px;
   width: 44px;
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #a77d80;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #bd8992;
+  font-style: italic;
+}
+
+.hero-note {
+  margin-top: 40px;
+  font-family: 'Playfair Display', serif;
+  color: #a77d80;
+  font-style: italic;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #9b8580;
+  margin-top: -25px;
+  margin-bottom: 35px;
+  font-size: 14px;
+}
+
+.category-icon {
+  display: block;
+  font-size: 38px;
+  margin-bottom: 18px;
+}
+
+.card button {
+  margin-top: 20px;
+  font-size: 12px;
+  padding: 10px 20px;
+}
+
+.card {
+  border: 1px solid #f2e5e3;
+}
