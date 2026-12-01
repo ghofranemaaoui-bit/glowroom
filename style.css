@@ -1,3 +1,62 @@
+
+/* GLOWROOM NAVIGATION */
+
+.navbar {
+  width: 100%;
+  padding: 20px 7%;
+  background: rgba(255, 250, 245, 0.95);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f0e3df;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(12px);
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 29px;
+  color: #a77d80;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.navbar nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navbar nav a {
+  text-decoration: none;
+  color: #72564f;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+.navbar nav a:hover {
+  color: #c58e9a;
+}
+
+@media (max-width: 650px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 18px 10px;
+  }
+
+  .navbar nav {
+    gap: 13px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navbar nav a {
+    font-size: 11px;
+  }
+}
 import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
 
 :root {
